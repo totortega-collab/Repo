@@ -1,2 +1,3 @@
-# Repo
-Repositorio para el trabajo práctico N°2 "Gestión Colaborativa" de Organización Empresarial.
+# Contexto
+
+Sistema simple de organización academica. Desarrollado como práctica de Git, GitHub y Jira.
